@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TEA COMMUNITY</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+/* Background */
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:radial-gradient(white 1px, transparent 1px);
+background-size:3px 3px;
+opacity:0.08;
+z-index:-1;
+}
+
+/* HEADER */
+.header{
+text-align:center;
+padding:30px 0 10px 0;
+font-size:18px;
+letter-spacing:6px;
+opacity:0.6;
+}
+
+/* LOADING FULL CENTER */
+#loading{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100vh;
+background:#000;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:9999;
+text-align:center;
+}
+
+#loading img{
+width:60vw;
+max-width:280px;
+animation:spin 4s linear infinite;
+margin-bottom:40px;
+}
+
+#loading h1{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:20vw;
+letter-spacing:3vw;
+background:linear-gradient(90deg,#ffffff,#aaaaaa);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+#loading p{
+position:absolute;
+bottom:15%;
+letter-spacing:4px;
+opacity:0.6;
+animation:blink 1.5s infinite;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+@keyframes blink{
+0%,100%{opacity:0.3;}
+50%{opacity:1;}
+}
+
+.fade-out{
+animation:fade 1s forwards;
+}
+
+@keyframes fade{
+to{opacity:0;visibility:hidden;}
+}
+
+/* PORTAL */
+.container{
+padding:20px;
+max-width:500px;
+margin:auto;
+}
+
+.card{
+background:rgba(255,255,255,0.03);
+border:1px solid rgba(255,255,255,0.08);
+border-radius:25px;
+padding:25px;
+margin-bottom:25px;
+backdrop-filter:blur(8px);
+transition:0.3s;
+cursor:pointer;
+}
+
+.card:hover{
+border:1px solid rgba(255,255,255,0.3);
+transform:translateY(-5px);
+}
+
+.card h2{
+font-size:20px;
+margin-bottom:10px;
+letter-spacing:2px;
+}
+
+.card p{
+font-size:13px;
+opacity:0.6;
+}
+
+.button{
+margin-top:15px;
+display:inline-block;
+font-size:12px;
+letter-spacing:2px;
+opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOADING -->
+<div id="loading">
+<img src="https://image2url.com/r2/default/images/1772615456862-f1146030-f489-49db-8950-bdc1006b383a.jpg">
+<h1>TEA</h1>
+<p>MEMUAT...</p>
+</div>
+
+<div class="header">TEA COMMUNITY</div>
+
+<div class="container">
+
+<div class="card" onclick="goTo('https://science534.github.io/Sejarah-tea/')">
+<h2>SEJARAH TEA</h2>
+<p>Awal Terbentuknya Komunitas TEA</p>
+<span class="button">BUKA PORTAL →</span>
+</div>
+
+<div class="card" onclick="goTo('https://chat.whatsapp.com/DHndTt4hJqp202DaJmVyiv?mode=gi_t')">
+<h2>GRUP GEN 1</h2>
+<p>Komunitas Generasi Pertama TEA</p>
+<span class="button">BUKA PORTAL →</span>
+</div>
+
+<div class="card" onclick="goTo('https://chat.whatsapp.com/LsO2nHPF4KgDHpXIMgKE87?mode=gi_t')">
+<h2>GRUP GEN 2</h2>
+<p>Komunitas Generasi Kedua TEA</p>
+<span class="button">BUKA PORTAL →</span>
+</div>
+
+<div class="card" onclick="goTo('https://whatsapp.com/channel/0029Vb7iOwe8F2pCMsNSZx2c')">
+<h2>SALURAN RESMI</h2>
+<p>Channel Informasi Resmi TEA</p>
+<span class="button">BUKA PORTAL →</span>
+</div>
+
+<div class="card" onclick="goTo('https://www.tiktok.com/@margateaofficial')">
+<h2>AKUN OFFICIAL</h2>
+<p>TikTok Resmi TEA</p>
+<span class="button">BUKA PORTAL →</span>
+</div>
+
+<div class="card" onclick="goTo('https://science534.github.io/TEA-WEB/')">
+<h2>ENSIKLOPEDIA 1</h2>
+<p>Database Ilmu & Pengetahuan TEA</p>
+<span class="button">BUKA PORTAL →</span>
+</div>
+
+<div class="card" onclick="goTo('https://science534.github.io/TEA-WEB2/')">
+<h2>ENSIKLOPEDIA 2</h2>
+<p>Database Lanjutan TEA</p>
+<span class="button">BUKA PORTAL →</span>
+</div>
+
+<div class="card" onclick="goTo('https://tea-formulir.vercel.app/')">
+<h2>PENDAFTARAN</h2>
+<p>Form Registrasi Anggota Baru</p>
+<span class="button">BUKA PORTAL →</span>
+</div>
+
+<div class="card" onclick="goTo('https://science534.github.io/TEA-CALCULATORE/')">
+<h2>SCIENCE CALCULATOR</h2>
+<p>Alat Hitung & Rumus Fisika</p>
+<span class="button">BUKA PORTAL →</span>
+</div>
+
+<div class="card" onclick="goTo('https://science534.github.io/ASTROSEARCH-TEA/')">
+<h2>TEA ASTRO SEARCH</h2>
+<p>Mesin Pencari Objek Astronomi</p>
+<span class="button">BUKA PORTAL →</span>
+</div>
+
+</div>
+
+<script>
+window.addEventListener("load",()=>{
+setTimeout(()=>{
+document.getElementById("loading").classList.add("fade-out");
+},2500);
+});
+
+function goTo(link){
+let load = document.getElementById("loading");
+load.classList.remove("fade-out");
+setTimeout(()=>{
+window.location.href = link;
+},1200);
+}
+</script>
+
+</body>
+  </html>
